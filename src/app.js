@@ -69,7 +69,7 @@ $('#research-rows').innerHTML = SITE.research.map(r => { const k = r.key; const 
 const pi = SITE.people.pi;
 const linked = x => x.url ? `<a href="${esc(x.url)}">${esc(x.text)}</a>` : esc(x.text);
 $('#pi').innerHTML = `${thumb(pi)}
-  <div><h2>${esc(pi.name)}</h2><p class="role">${pi.roles.map(linked).join('<br>')}<br><a href="mailto:${esc(pi.email)}">${esc(pi.email)}</a></p>
+  <div><h2>${esc(pi.name)}</h2><p class="role">${pi.roles.map(linked).join('<br>')}${pi.email ? `<br><a href="mailto:${esc(pi.email)}">${esc(pi.email)}</a>` : ''}</p>
   <ul class="cv">${pi.cv.map(c=>`<li><span>${esc(c.years)}</span>${linked(c)}</li>`).join('')}</ul></div>`;
 const tints = ["var(--blue)","var(--green)","var(--sky)"];
 const person = (p,i) => `<div class="person">${thumb(p, ` style="background:color-mix(in srgb,${tints[i%3]} 13%,var(--white));color:${tints[i%3]}"`)}<b>${esc(p.name)}</b>${p.argonne?'<span>Based at Argonne</span>':''}</div>`;

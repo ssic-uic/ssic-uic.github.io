@@ -105,6 +105,7 @@ test("members with a photo show it; everyone else keeps their initials", async (
   const d = dom.window.document;
   assert.deepStrictEqual(errors, []);
   assert.strictEqual(d.querySelector("#pi img.ph").getAttribute("src"), "assets/photos/jordi-cabana.webp?v=1");
+  assert.ok(!d.querySelector("#pi a[href^='mailto:']"), "the PI's email is shown although people.yml has none (owner removed it, 30 Nov 2026)");
   const first = d.querySelector("#grads .person");
   assert.strictEqual(first.querySelector("img.ph").getAttribute("alt"), "");
   assert.strictEqual(d.querySelectorAll("#grads img.ph").length, 1);

@@ -35,7 +35,7 @@ function validate(d) {
   const pi = d.people && d.people.pi;
   if (!pi) errs.push("people.yml: missing pi");
   else {
-    need(pi, ["name", "roles", "email"], "people.yml pi");
+    need(pi, ["name", "roles"], "people.yml pi"); // email optional: shown only when set
     (pi.roles || []).forEach((r, i) => need(r, ["text"], `people.yml pi role ${i + 1}`));
     (pi.cv || []).forEach((c, i) => need(c, ["years", "text"], `people.yml pi cv ${i + 1}`));
   }
