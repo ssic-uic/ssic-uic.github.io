@@ -10,6 +10,7 @@
 // - papers already listed are permanent: the sync updates their details from Crossref
 //   (and swaps a listed preprint for its published version) but never removes or
 //   hides them. Only the owner removes a listed paper. The rules below apply to new items.
+// - a title the owner corrected (title_set_by: owner) is never replaced by Crossref's.
 // - themes set by the owner (themes_set_by: owner) are never changed; new papers get
 //   a guess (themes_set_by: guess).
 // - anything that needs the owner's decision goes to data/review.yml with the date it
@@ -293,7 +294,8 @@ async function main() {
     if (!c.year || !c.title) return;
     const before = JSON.stringify(p);
     if (p.doi && normDoi(p.doi) !== doi) byDoi.delete(normDoi(p.doi));
-    Object.assign(p, { doi, url: `https://doi.org/${doi}`, title: c.title, year: c.year, published: c.published, authors: c.authors, citation: c.citation });
+    // a title the owner corrected (title_set_by: owner) is kept; Crossref still refreshes the rest
+    Object.assign(p, { doi, url: `https://doi.org/${doi}`, title: p.title_set_by === "owner" ? p.title : c.title, year: c.year, published: c.published, authors: c.authors, citation: c.citation });
     if (!p.journal || PREPRINT_VENUE.test(p.journal)) p.journal = c.journal || (w && w.journal) || p.journal;
     delete p.check; delete p.hide;
     byDoi.set(doi, p); byTitle.set(normTitle(p.title), p);
@@ -447,7 +449,7 @@ async function main() {
 
   // ---- write ----
   existing.sort((a, b) => (b.year - a.year) || String(b.published || "").localeCompare(String(a.published || "")) || a.title.localeCompare(b.title));
-  const order = ["year", "published", "title", "authors", "journal", "citation", "url", "doi", "themes", "themes_set_by", "corresponding", "corresponding_set_by", "group_check", "added"];
+  const order = ["year", "published", "title", "title_set_by", "authors", "journal", "citation", "url", "doi", "themes", "themes_set_by", "corresponding", "corresponding_set_by", "group_check", "added"];
   const tidy = existing.map(p => Object.fromEntries(order.filter(k => p[k] !== undefined && p[k] !== "").map(k => [k, p[k]])));
   fs.writeFileSync(PUBS, header + "\n" + YAML.stringify(tidy, { lineWidth: 0 }));
   fs.writeFileSync(EXCLUDED, "# Works left out of the site because they are not peer-reviewed journal articles\n# (conference abstracts, proceedings, book chapters, preprints, editorials).\n# by: rule = left out automatically; owner = the owner's decision. The sync never re-adds\n# anything listed here. To revisit one, delete its entry.\n" + YAML.stringify(excludedList, { lineWidth: 0 }));

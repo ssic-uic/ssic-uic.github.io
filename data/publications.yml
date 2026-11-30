@@ -3,6 +3,7 @@
 # themes: any of ion (ion transport in solids), redox (redox beyond the metal),
 #   interface (reactivity at electrochemical interfaces), xray (X-ray analytical science). Empty = other.
 # themes_set_by: "guess" until the owner confirms or changes them; then "owner". The sync never overwrites "owner".
+# title_set_by: owner when the owner corrected the title (e.g. a formula Crossref mangles); the sync keeps it.
 # corresponding: true when J. Cabana is a corresponding author (the Research page shows each theme's three
 #   most recent such papers); false when he isn't; absent when unknown. corresponding_set_by: "openalex"
 #   (from OpenAlex, refreshed weekly) or "owner" (the owner's word; the sync never overwrites it).
@@ -1181,8 +1182,9 @@
   citation: 288, 121365
   url: https://doi.org/10.1016/j.jssc.2020.121365
   doi: 10.1016/j.jssc.2020.121365
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: false
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -1278,8 +1280,9 @@
   citation: 32, 6161–6175
   url: https://doi.org/10.1021/acs.chemmater.0c01986
   doi: 10.1021/acs.chemmater.0c01986
-  themes: []
-  themes_set_by: guess
+  themes:
+    - xray
+  themes_set_by: owner
   corresponding: true
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -1445,8 +1448,9 @@
   citation: 12, 22150–22160
   url: https://doi.org/10.1039/d0nr05060a
   doi: 10.1039/d0nr05060a
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: true
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -1472,8 +1476,9 @@
   citation: 32, 663–670
   url: https://doi.org/10.1021/acs.chemmater.9b02450
   doi: 10.1021/acs.chemmater.9b02450
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: true
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -1619,14 +1624,16 @@
   added: 2026-11-15
 - year: 2019
   published: "2019"
-  title: Electrochemical Lithium Extraction and Insertion Process of Sol-Gel Synthesized LiMnPO4via Two-Phase Mechanism
+  title: Electrochemical Lithium Extraction and Insertion Process of Sol-Gel Synthesized LiMnPO4 via Two-Phase Mechanism
+  title_set_by: owner
   authors: L. Esmezjan, D. Mikhailova, M. Etter, J. Cabana, C. P. Grey, S. Indris and H. Ehrenberg
   journal: J. Electrochem. Soc.
   citation: 166, A1257–A1265
   url: https://doi.org/10.1149/2.1311906jes
   doi: 10.1149/2.1311906jes
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   added: 2026-11-15
 - year: 2019
   published: "2019"
@@ -1677,8 +1684,9 @@
   citation: 30, 3882–3893
   url: https://doi.org/10.1021/acs.chemmater.8b01372
   doi: 10.1021/acs.chemmater.8b01372
-  themes: []
-  themes_set_by: guess
+  themes:
+    - redox
+  themes_set_by: owner
   corresponding: false
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -1733,8 +1741,9 @@
   citation: 30, 1496–1504
   url: https://doi.org/10.1021/acs.chemmater.7b03640
   doi: 10.1021/acs.chemmater.7b03640
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: true
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -1789,8 +1798,9 @@
   citation: 165, A3537–A3543
   url: https://doi.org/10.1149/2.1211814jes
   doi: 10.1149/2.1211814jes
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   added: 2026-11-15
 - year: 2018
   published: "2018"
@@ -1800,8 +1810,9 @@
   citation: 10, 6954–6961
   url: https://doi.org/10.1039/c7nr08612a
   doi: 10.1039/c7nr08612a
-  themes: []
-  themes_set_by: guess
+  themes:
+    - interface
+  themes_set_by: owner
   corresponding: true
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -1841,8 +1852,9 @@
   citation: 17, 7364–7371
   url: https://doi.org/10.1021/acs.nanolett.7b03086
   doi: 10.1021/acs.nanolett.7b03086
-  themes: []
-  themes_set_by: guess
+  themes:
+    - xray
+  themes_set_by: owner
   corresponding: true
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -2020,8 +2032,9 @@
   citation: 4, 8255–8262
   url: https://doi.org/10.1039/c6ta00424e
   doi: 10.1039/c6ta00424e
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: true
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -2058,8 +2071,9 @@
   citation: 15, 4282–4288
   url: https://doi.org/10.1021/acs.nanolett.5b01314
   doi: 10.1021/acs.nanolett.5b01314
-  themes: []
-  themes_set_by: guess
+  themes:
+    - xray
+  themes_set_by: owner
   corresponding: true
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -2127,8 +2141,9 @@
   citation: 576, 55–60
   url: https://doi.org/10.1016/j.tsf.2014.11.019
   doi: 10.1016/j.tsf.2014.11.019
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: false
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -2183,8 +2198,9 @@
   citation: 2, 17919–17924
   url: https://doi.org/10.1039/c4ta04299a
   doi: 10.1039/c4ta04299a
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: false
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -2309,8 +2325,9 @@
   citation: 2, 172–181
   url: https://doi.org/10.1039/c3ta13999a
   doi: 10.1039/c3ta13999a
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: false
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -2336,8 +2353,9 @@
   citation: 4, 35988–35996
   url: https://doi.org/10.1039/c4ra05189k
   doi: 10.1039/c4ra05189k
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: true
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -2362,8 +2380,9 @@
   citation: 2, 3216
   url: https://doi.org/10.1039/c3ta14793b
   doi: 10.1039/c3ta14793b
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: false
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -2397,14 +2416,16 @@
   added: 2026-11-15
 - year: 2013
   published: 2013-11-07
-  title: Electrochemical Reactivity with Lithium of Spinel-type ZnFe2– yCryO4 (0 ≤ y ≤ 2)
+  title: Electrochemical Reactivity with Lithium of Spinel-type ZnFe2–yCryO4 (0 ≤ y ≤ 2)
+  title_set_by: owner
   authors: P. F. Teh, S. S. Pramana, C. Kim, C.-M. Chen, C.-H. Chuang, Y. Sharma, J. Cabana and S. Madhavi
   journal: J. Phys. Chem. C
   citation: 117, 24213–24223
   url: https://doi.org/10.1021/jp408762v
   doi: 10.1021/jp408762v
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: false
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -2492,14 +2513,16 @@
   added: 2026-11-15
 - year: 2013
   published: "2013"
-  title: Effect of Si(iv) substitution on electrochemical, magnetic and spectroscopic performance of nanosized LiMn2−xSixO4
+  title: Effect of Si(IV) substitution on electrochemical, magnetic and spectroscopic performance of nanosized LiMn2−xSixO4
+  title_set_by: owner
   authors: A. Iturrondobeitia, A. Goñi, L. Lezama, C. Kim, M. Doeff, J. Cabana and T. Rojo
   journal: J. Mater. Chem. A
   citation: 1, 10857
   url: https://doi.org/10.1039/c3ta11659j
   doi: 10.1039/c3ta11659j
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: false
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -2537,8 +2560,9 @@
   citation: 160, A46–A52
   url: https://doi.org/10.1149/2.048301jes
   doi: 10.1149/2.048301jes
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   added: 2026-11-15
 - year: 2012
   published: 2012-11
@@ -2630,8 +2654,9 @@
   citation: 24, 166–173
   url: https://doi.org/10.1021/cm2026619
   doi: 10.1021/cm2026619
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: false
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -2655,8 +2680,9 @@
   citation: 158, A997
   url: https://doi.org/10.1149/1.3606570
   doi: 10.1149/1.3606570
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   added: 2026-11-15
 - year: 2011
   published: "2011"
@@ -2666,8 +2692,9 @@
   citation: 21, 10012
   url: https://doi.org/10.1039/c0jm04197a
   doi: 10.1039/c0jm04197a
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: true
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -2732,8 +2759,9 @@
   citation: 22, 1249–1262
   url: https://doi.org/10.1021/cm902714v
   doi: 10.1021/cm902714v
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: false
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -2759,8 +2787,9 @@
   citation: 48, 5141–5153
   url: https://doi.org/10.1021/ic900082u
   doi: 10.1021/ic900082u
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: false
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -2798,8 +2827,9 @@
   citation: 19, 3979
   url: https://doi.org/10.1039/b901491h
   doi: 10.1039/b901491h
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: false
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -2853,8 +2883,9 @@
   citation: 166, 492–498
   url: https://doi.org/10.1016/j.jpowsour.2006.12.107
   doi: 10.1016/j.jpowsour.2006.12.107
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: false
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -2922,8 +2953,9 @@
   citation: 631, 2136–2141
   url: https://doi.org/10.1002/zaac.200570030
   doi: 10.1002/zaac.200570030
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: false
   corresponding_set_by: openalex
   added: 2026-11-15
@@ -2947,8 +2979,9 @@
   citation: 43, 7050–7060
   url: https://doi.org/10.1021/ic049138z
   doi: 10.1021/ic049138z
-  themes: []
-  themes_set_by: guess
+  themes:
+    - ion
+  themes_set_by: owner
   corresponding: false
   corresponding_set_by: openalex
   added: 2026-11-15

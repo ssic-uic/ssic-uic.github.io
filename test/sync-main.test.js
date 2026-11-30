@@ -50,7 +50,9 @@ test("listed papers stay; only new items reach the owner", async () => {
     listed("10.1/kept", "Known before, silent now", 2024, { corresponding: true, corresponding_set_by: "openalex", journal: "Chemistry of Materials" }),
     listed("10.1/unknown", "Recent, nobody flagged", 2026),
     listed("10.1/old", "Old, nobody flagged", 2003, { authors: "X. Li and J. Cabana", journal: "Weird J." }),
+    listed("10.1/fixed", "Insertion in LiMnPO4 via Two Phases", 2019, { title_set_by: "owner" }),
   ]));
+  crossref["10.1/fixed"] = article("Insertion in LiMnPO4via Two Phases", { issued: { "date-parts": [[2019, 3, 1]] } });
   for (const [d, t] of [["10.1/unknown", "Recent, nobody flagged"], ["10.1/old", "Old, nobody flagged"], ["10.1/corr", "Mine as corresponding"], ["10.1/notcorr", "Someone else corresponding"], ["10.1/kept", "Known before, silent now"]]) crossref[d] = article(t, { issued: { "date-parts": [[{ K: 2024, R: 2026, O: 2003 }[t[0]] || 2025, t[0] === "R" ? 6 : 1, 1]] },
     ...(t[0] === "O" ? { author: [{ given: "Xin", family: "Li" }, { given: "Jordi", family: "Cabana" }] } : {}) });
   w("extra-papers.yml", []); w("excluded.yml", []);
@@ -75,6 +77,8 @@ test("listed papers stay; only new items reach the owner", async () => {
   const titles = pubs.map(p => p.title);
   assert.ok(titles.includes("A listed paper that became odd"), "a listed paper was removed");
   assert.deepStrictEqual(pubs.find(p => p.doi === "10.1/listed").themes, ["ion"], "owner's themes changed");
+  const fixed = pubs.find(p => p.doi === "10.1/fixed");
+  assert.deepStrictEqual([fixed.title, fixed.title_set_by], ["Insertion in LiMnPO4 via Two Phases", "owner"], "owner's title replaced by Crossref's");
   assert.ok(titles.includes("A new peer-reviewed article"), "new article not added");
   assert.ok(!titles.includes("A meeting abstract"), "abstract was added");
   assert.ok(!titles.includes("Somebody else's paper"), "non-author paper was added");

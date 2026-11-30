@@ -27,6 +27,8 @@ function validate(d) {
     (p.themes || []).forEach(t => { if (!THEMES.includes(t)) errs.push(`${where}: unknown theme "${t}"`); });
     (p.group_check || []).forEach(a => { if (!String(p.authors || "").split(/, | and /).map(x => x.trim()).includes(a)) errs.push(`${where}: group_check "${a}" is not on the author list`); });
     if (p.corresponding !== undefined && typeof p.corresponding !== "boolean") errs.push(`${where}: corresponding must be true or false`);
+    if (p.title_set_by !== undefined && p.title_set_by !== "owner") errs.push(`${where}: title_set_by can only be owner`);
+    if (p.themes_set_by !== undefined && !["guess", "owner"].includes(p.themes_set_by)) errs.push(`${where}: themes_set_by must be guess or owner`);
     if (p.corresponding_set_by !== undefined && !["openalex", "owner"].includes(p.corresponding_set_by)) errs.push(`${where}: corresponding_set_by must be openalex or owner`);
   });
 
