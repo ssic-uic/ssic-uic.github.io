@@ -821,7 +821,8 @@
   corresponding_set_by: openalex
 - year: 2022
   published: 2022-06-21
-  title: Unprecedented Multifunctionality in 1D Nb1‐ x Ta x S3 Transition Metal Trichalcogenide Alloy
+  title: Unprecedented Multifunctionality in 1D Nb1–xTaxS3 Transition Metal Trichalcogenide Alloy
+  title_set_by: owner
   authors: Z. Hemmat, A. Ahmadiparidari, S. Wang, K. Kumar, M. Zepeda, C. Zhang, N. Dandu, S. Rastegar, L. Majidi, A. Jaradat, A. Ngo, K. Thornton, L. A. Curtiss, J. Cabana, Z. Huang and A. Salehi‐Khojin
   journal: Adv. Funct. Mater.
   citation: 32, 2205214
@@ -1456,7 +1457,8 @@
   added: 2026-11-15
 - year: 2019
   published: 2019-12-27
-  title: Probing Electrochemical Mg-Ion Activity in MgCr2– x V x O4 Spinel Oxides
+  title: Probing Electrochemical Mg-Ion Activity in MgCr2–xVxO4 Spinel Oxides
+  title_set_by: owner
   authors: B. J. Kwon, K.-C. Lau, H. Park, Y. A. Wu, K. L. Hawthorne, H. Li, S. Kim, I. L. Bolotin, T. T. Fister, P. Zapol, R. F. Klie, J. Cabana, C. Liao, S. H. Lapidus, B. Key and J. T. Vaughey
   journal: Chem. Mater.
   citation: 32, 1162–1171
@@ -2065,7 +2067,8 @@
   added: 2026-11-15
 - year: 2015
   published: 2015-06-10
-  title: Dependence on Crystal Size of the Nanoscale Chemical Phase Distribution and Fracture in Li x FePO4
+  title: Dependence on Crystal Size of the Nanoscale Chemical Phase Distribution and Fracture in LixFePO4
+  title_set_by: owner
   authors: Y.-S. Yu, C. Kim, D. A. Shapiro, M. Farmand, D. Qian, T. Tyliszczak, A. L. D. Kilcoyne, R. Celestre, S. Marchesini, J. Joseph, P. Denes, T. Warwick, F. C. Strobridge, C. P. Grey, H. Padmore, Y. S. Meng, R. Kostecki and J. Cabana
   journal: Nano Lett.
   citation: 15, 4282–4288
