@@ -10,6 +10,20 @@
 # group_check: authors who might be group members, held unbolded until the owner answers (see group-authors.yml).
 # check: something to verify against the journal; the sync clears it once Crossref confirms.
 # Copied from the v0 design (cabana.chem.uic.edu, 13 Nov 2026); 2022-2025 only so far.
+- year: 2027
+  published: 2027-02
+  title: Influence of material extrusion additive manufacturing on the microstructural anisotropy and electrolyte permeability of ceramic LiCoO2 cathodes
+  authors: J. F. Valera-Jiménez, J. R. Marín-Rueda, A. Gueddari-Aourir, M. Castro-García, F. Shi, J. Cabana, J. Canales-Vázquez and J. C. Pérez-Flores
+  journal: Journal of Energy Storage
+  citation: 185, 125936
+  url: https://doi.org/10.1016/j.est.2026.125936
+  doi: 10.1016/j.est.2026.125936
+  themes:
+    - ion
+  themes_set_by: guess
+  corresponding: false
+  corresponding_set_by: openalex
+  added: 2026-12-07
 - year: 2026
   published: 2026-11-10
   title: "Tuning MoS2 Interlayer Spacing for Mg2+ Insertion: Navigating the Capacity–Stability Trade-Off in Mg-Ion Batteries"

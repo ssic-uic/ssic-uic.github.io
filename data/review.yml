@@ -5,8 +5,8 @@
 # that theme's not_shown in research.yml), group-author (is this author a group member? answer in
 # data/group-authors.yml: confirmed or not), journal-name (journal missing from data/journals.yml: add its CAS form).
 # An item leaves this list once it is decided: added to extra-papers.yml, excluded.yml, or known.yml.
-- kind: openalex-find
+- kind: journal-name
   title: Influence of material extrusion additive manufacturing on the microstructural anisotropy and electrolyte permeability of ceramic LiCoO2 cathodes
   doi: 10.1016/j.est.2026.125936
-  detail: Journal of Energy Storage, 2027. Linked to the ORCID iD by OpenAlex but not on the ORCID record. Crossref lists J. Cabana as an author.
-  first_seen: 2026-12-01
+  detail: 2027. The journal "Journal of Energy Storage" isn't in the site's list of CAS abbreviations (data/journals.yml). What is its CAS abbreviation?
+  first_seen: 2026-12-07
